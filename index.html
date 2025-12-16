@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма обратной связи</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="text/javascript" src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Обратная связь</h1>
+            <p>Свяжитесь с нами, чтобы задать вопросы, оставить предложения или получить консультацию по нашим продуктам и услугам</p>
+        </header>
+
+        <button class="open-form-btn" id="openFormBtn">
+            <i class="fas fa-paper-plane"></i> Открыть форму обратной связи
+        </button>
+    </div>
+
+    <!-- Попап с формой -->
+    <div class="overlay" id="overlay"></div>
+    <div class="popup" id="popup">
+        <div class="popup-header">
+            <h2>Форма обратной связи</h2>
+            <button class="close-btn" id="closeBtn">&times;</button>
+        </div>
+        <div class="form-container">
+            <div class="message" id="message"></div>
+            
+            <form id="feedbackForm">
+                <div class="form-group">
+                    <label for="fullName">ФИО *</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Введите ваше полное имя">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="example@domain.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67">
+                    <span class="phone-hint">Укажите телефон для оперативной связи</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="organization">Организация</label>
+                    <input type="text" id="organization" name="organization" placeholder="Название вашей компании">
+                </div>
+                
+                <div class="form-group">
+                    <label for="messageText">Сообщение *</label>
+                    <textarea id="messageText" name="message" required placeholder="Опишите ваш вопрос или предложение..."></textarea>
+                </div>
+                
+                <div class="checkbox-group">
+                    <input type="checkbox" id="privacyPolicy" name="privacyPolicy" required>
+                    <label for="privacyPolicy">
+                        Я согласен(а) с <a href="#" id="policyLink">политикой обработки персональных данных</a> *
+                    </label>
+                </div>
+                
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <i class="fas fa-paper-plane"></i> Отправить сообщение
+                </button>
+            </form>
+        </div>
+    </div>
+
+    
+</body>
+</html>
